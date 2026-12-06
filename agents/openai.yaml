@@ -1,0 +1,14 @@
+interface:
+  display_name: Clean Vector Logo
+  short_description: Clean up logos and icons and export editable SVGs and PNGs
+  default_prompt: Use $clean-vector-logo to clean up this icon and export an editable
+    SVG and a matching PNG.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
